@@ -76,9 +76,11 @@ function draw(panel, spec, state) {
     }
 }
 
-const contest = document.querySelector('header [aria-current]').textContent.at(-1);
+const pageContest = document.querySelector('header [aria-current]')?.textContent.match(/Контест ([12])/)?.[1];
 for (const widget of document.querySelectorAll('.grid')) {
-    const task = widget.closest('article').id.slice(5);
+    const article = widget.closest('article');
+    const contest = article.dataset.contest || pageContest;
+    const task = article.dataset.task || article.id.slice(5);
     const trace = JSON.parse(widget.querySelector('script').textContent);
     const lines = [...widget.querySelectorAll('.line')];
     const slider = widget.querySelector('input');
