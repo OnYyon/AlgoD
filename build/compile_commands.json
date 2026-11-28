@@ -1,0 +1,62 @@
+[
+{
+  "directory": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin24-g++-16   -g -std=c++20 -arch arm64 -o CMakeFiles/task1.dir/src/task1.cpp.o -c \"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/HM/Contest_1/src/task1.cpp\"",
+  "file": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/HM/Contest_1/src/task1.cpp",
+  "output": "CMakeFiles/task1.dir/src/task1.cpp.o"
+},
+{
+  "directory": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin24-g++-16   -g -std=c++20 -arch arm64 -o CMakeFiles/task2.dir/src/task2.cpp.o -c \"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/HM/Contest_1/src/task2.cpp\"",
+  "file": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/HM/Contest_1/src/task2.cpp",
+  "output": "CMakeFiles/task2.dir/src/task2.cpp.o"
+},
+{
+  "directory": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin24-g++-16   -g -std=c++20 -arch arm64 -o CMakeFiles/task2_1.dir/src/task2_1.cpp.o -c \"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/HM/Contest_1/src/task2_1.cpp\"",
+  "file": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/HM/Contest_1/src/task2_1.cpp",
+  "output": "CMakeFiles/task2_1.dir/src/task2_1.cpp.o"
+},
+{
+  "directory": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin24-g++-16   -g -std=c++20 -arch arm64 -o CMakeFiles/task3.dir/src/task3.cpp.o -c \"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/HM/Contest_1/src/task3.cpp\"",
+  "file": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/HM/Contest_1/src/task3.cpp",
+  "output": "CMakeFiles/task3.dir/src/task3.cpp.o"
+},
+{
+  "directory": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin24-g++-16   -g -std=c++20 -arch arm64 -o CMakeFiles/task4.dir/src/task4.cpp.o -c \"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/HM/Contest_1/src/task4.cpp\"",
+  "file": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/HM/Contest_1/src/task4.cpp",
+  "output": "CMakeFiles/task4.dir/src/task4.cpp.o"
+},
+{
+  "directory": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin24-g++-16   -g -std=c++20 -arch arm64 -o CMakeFiles/task5.dir/src/task5.cpp.o -c \"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/HM/Contest_1/src/task5.cpp\"",
+  "file": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/HM/Contest_1/src/task5.cpp",
+  "output": "CMakeFiles/task5.dir/src/task5.cpp.o"
+},
+{
+  "directory": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-build/googlemock",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin24-g++-16  -I\"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-src/googlemock/include\" -I\"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-src/googlemock\" -isystem \"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-src/googletest/include\" -isystem \"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-src/googletest\" -g -std=c++20 -arch arm64 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock.dir/src/gmock-all.cc.o -c \"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-src/googlemock/src/gmock-all.cc\"",
+  "file": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o"
+},
+{
+  "directory": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-build/googlemock",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin24-g++-16  -isystem \"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-src/googlemock/include\" -isystem \"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-src/googlemock\" -isystem \"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-src/googletest/include\" -isystem \"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-src/googletest\" -g -std=c++20 -arch arm64 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock_main.dir/src/gmock_main.cc.o -c \"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-src/googlemock/src/gmock_main.cc\"",
+  "file": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o"
+},
+{
+  "directory": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-build/googletest",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin24-g++-16  -I\"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-src/googletest/include\" -I\"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-src/googletest\" -g -std=c++20 -arch arm64 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest.dir/src/gtest-all.cc.o -c \"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-src/googletest/src/gtest-all.cc\"",
+  "file": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o"
+},
+{
+  "directory": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-build/googletest",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin24-g++-16  -isystem \"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-src/googletest/include\" -isystem \"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-src/googletest\" -g -std=c++20 -arch arm64 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest_main.dir/src/gtest_main.cc.o -c \"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-src/googletest/src/gtest_main.cc\"",
+  "file": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o"
+}
+]
