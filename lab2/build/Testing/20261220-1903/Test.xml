@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="Darwin-aarch64-apple-darwin24-g++-16"
+	BuildStamp="20261220-1903-Experimental"
+	Name="iMac-Kim.local"
+	Generator="ctest-4.2.3"
+	CompilerName="/opt/homebrew/bin/aarch64-apple-darwin24-g++-16"
+	CompilerVersion="16.2.0"
+	OSName="macOS"
+	Hostname="iMac-Kim.local"
+	OSRelease="15.6"
+	OSVersion="24G84"
+	OSPlatform="arm64"
+	Is64Bits="1"
+	VendorString="Apple"
+	VendorID="Apple"
+	FamilyID="0"
+	ModelID="0"
+	ModelName="Apple M4"
+	ProcessorCacheSize="131072"
+	NumberOfLogicalCPU="10"
+	NumberOfPhysicalCPU="10"
+	TotalVirtualMemory="0"
+	TotalPhysicalMemory="32768"
+	LogicalProcessorsPerPhysical="10"
+	ProcessorClockFrequency="0"
+	>
+	<Testing>
+		<StartDateTime>Dec 25 17:16 MSK</StartDateTime>
+		<StartTestTime>1798208172</StartTestTime>
+		<TestList/>
+		<EndDateTime>Dec 25 17:16 MSK</EndDateTime>
+		<EndTestTime>1798208172</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>

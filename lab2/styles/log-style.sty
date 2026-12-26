@@ -1,0 +1,27 @@
+% Адаптация report_pattern для XeLaTeX / Tectonic
+\usepackage{fontspec}
+\setmainfont{DejaVuSerif}[Path=fonts/,Extension=.ttf,BoldFont=*-Bold]
+\setmonofont{DejaVuSansMono}[Path=fonts/,Extension=.ttf,BoldFont=*-Bold,Scale=0.88]
+\usepackage{xcolor,listings}
+\lstset{language=C++,basicstyle=\footnotesize\ttfamily,keywordstyle=\bfseries\color{green!40!black},numbers=left,numberstyle=\tiny,frame=l,breaklines=true,columns=fullflexible,keepspaces=true,showstringspaces=false}
+\renewcommand{\lstlistingname}{Листинг}
+\renewcommand{\thesection}{\arabic{section}.}
+\renewcommand{\thesubsection}{\thesection\arabic{subsection}.}
+\frenchspacing
+\newcommand{\enquote}[1]{«#1»}
+\oddsidemargin=-0.4mm
+\textwidth=160mm
+\topmargin=4.6mm
+\textheight=210mm
+
+\parindent=0pt
+\parskip=3pt
+
+\newcommand{\CWPHeader}[1]{\addtocounter{section}{-1}\section{#1}}
+
+% Заголовок лабораторной работы.
+% Единственный аргумент --- ее тема
+\newcommand{\CWHeader}[1]{\section*{#1}}
+
+\newcommand{\CWProblem}[1]{\par\textbf{Задача. }#1}
+\emergencystretch=3em

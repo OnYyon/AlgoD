@@ -1,0 +1,18 @@
+Start testing: Dec 20 22:13 MSK
+----------------------------------------------------------
+1/1 Testing: matching_statistics
+1/1 Test: matching_statistics
+Command: "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/lab2/build/test_statistics"
+Directory: /Users/onyyon/Desktop/All Python, C++, PS/University/Algo/lab2/build
+"matching_statistics" start time: Dec 20 22:13 MSK
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.44 sec
+----------------------------------------------------------
+Test Passed.
+"matching_statistics" end time: Dec 20 22:13 MSK
+"matching_statistics" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 20 22:13 MSK

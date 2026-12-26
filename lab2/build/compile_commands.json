@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/lab2/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin24-g++-16   -g -arch arm64 -o CMakeFiles/lab2.dir/suffixTree.cpp.o -c \"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/lab2/suffixTree.cpp\"",
+  "file": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/lab2/suffixTree.cpp",
+  "output": "CMakeFiles/lab2.dir/suffixTree.cpp.o"
+},
+{
+  "directory": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/lab2/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin24-g++-16   -g -arch arm64 -o CMakeFiles/test_statistics.dir/tests/test_statistics.cpp.o -c \"/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/lab2/tests/test_statistics.cpp\"",
+  "file": "/Users/onyyon/Desktop/All Python, C++, PS/University/Algo/lab2/tests/test_statistics.cpp",
+  "output": "CMakeFiles/test_statistics.dir/tests/test_statistics.cpp.o"
+}
+]
